@@ -1,1 +1,2 @@
 Learning how to create branches , merge them amd resolve conflict manually
+added new branch
